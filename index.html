@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="script.js"></script>
+</head>
+<body>
+<!-- NAV -->
+<nav>
+ <div class="header">
+  <div class="header__main">   
+    <i class="fa-solid fa-film"></i>
+   <h2 class="header__title">Simple Movies</h2>
+  </div>
+      <!-- SEARRCH BAR -->
+      <form class="search__form" id="searchForm">
+        <div class="search__bar">
+          <input type="text" class="search__form--input" type="text" id="searchInput" placeholder="Search for a movie...">
+          <button class="search__btn" type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+      </form>
+      <!-- LOGO :/ -->
+       <figure class="mav__logo"><i class="fa-solid fa-m"></i></figure>
+  </div>
+</nav>
+
+<!-- BACKGROUND -->
+  <!-- <div class="background">
+    <img src="https://gzhstories.clicrbs.com.br/wp-content/uploads/2022/04/Nick-Julia-stock.jpg" class="background__img">
+  </div> -->
+ 
+
+ <!-- MAIN BODY -->
+<main>
+  <!-- FILTER -->
+  <div class="movie__filter">
+    <select class="movie__select">
+      <option value="" disabled selected>Filter</option>
+      <option value="oldest__to__newest">Oldest to Newest</option>
+      <option value="newest__to__oldest">Newest to Oldest</option>
+      <option value="a__z">A-Z</option>
+      <option value="z__a">Z-A</option>
+    </select>
+  </div>
+
+  <!-- MOVIE SECTION -->
+   <div class="movie__grid" id="moviesGrid">
+      <div class="movie__card">
+        <img src="https://m.media-amazon.com/images/M/MV5BZDI1NGU2ODAtNzBiNy00MWY5LWIyMGEtZjUxZjUwZmZiNjBlXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg" class="movie__poster">
+        <h3 class="movie__title">Captain Marvel</h3>
+        <p class="movie__year">2019</p>
+      </div>
+
+      <div class="movie__card">
+        <img src="https://m.media-amazon.com/images/M/MV5BNzlkNjBmOWUtOTgzZS00OWIzLThkNWEtZTg5MGY2ODAyYzZjXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg" class="movie__poster">
+        <h3 class="movie__title">Ms. Marvel</h3>
+        <p class="movie__year">2022</p>
+      </div>
+
+      <div class="movie__card">
+        <img src="https://m.media-amazon.com/images/M/MV5BNGNkYjI3ZWUtN2MzMS00NDg5LWE5MmYtZGE4Zjc0OGVhODM4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg" class="movie__poster">
+        <h3 class="movie__title">Marvel Zombies</h3>
+        <p class="movie__year">2025-2026</p>
+      </div>
+
+      <div class="movie__card">
+        <img src="https://m.media-amazon.com/images/M/MV5BZDIwZTM4M2QtMWFhYy00N2VmLWFlMjItMzI3NjBjYTc0OTMxXkEyXkFqcGdeQXVyNTE1NjY5Mg@@._V1_SX300.jpg" class="movie__poster">
+        <h3 class="movie__title">Marvel One-Shot: Agent Carter</h3>
+        <p class="movie__year">2013</p>
+      </div>
+
+      <div class="movie__card">
+        <img src="https://m.media-amazon.com/images/M/MV5BZGFkMTZkMDQtNzM4Yy00YWEwLTkzOWEtZTMyNDRlNmJhYWJhXkEyXkFqcGdeQXVyNTE1NjY5Mg@@._V1_SX300.jpg"class="movie__poster">
+        <h3 class="movie__title">Marvel One-Shot: All Hail the King</h3>
+        <p class="movie__year">2014</p>
+      </div>
+
+      <div class="movie__card">
+        <img src="https://m.media-amazon.com/images/M/MV5BMjNlMzAxNmQtOGEwZi00NTEyLWI0NWYtMTlhNmE2YTA3ZDVhXkEyXkFqcGdeQXVyNTE1NjY5Mg@@._V1_SX300.jpg"class="movie__poster">
+        <h3 class="movie__title">Marvel One-Shot: Item 47</h3>
+        <p class="movie__year">2012</p>
+      </div>
+
+      <div class="movie__card">
+        <img src="https://m.media-amazon.com/images/M/MV5BYmVlYTg3N2QtMWM2OS00YWQyLWI2M2MtMDc0ZjBkZjk1MTY3XkEyXkFqcGdeQXVyNTE1NjY5Mg@@._V1_SX300.jpg"class="movie__poster">
+        <h3 class="movie__title">Marvel One-Shot: A Funny Thing Happened on the Way to Thor's Hammer</h3>
+        <p class="movie__year">2011</p>
+      </div>
+
+      <div class="movie__card">
+        <img src="https://m.media-amazon.com/images/M/MV5BNGE4YjU5MDAtYzYzMC00M2RlLTk0NDgtNDU1MjgyMGI0MjI3XkEyXkFqcGdeQXVyNTE1NjY5Mg@@._V1_SX300.jpg"class="movie__poster">
+        <h3 class="movie__title">Marvel One-Shot: The Consultant</h3>
+        <p class="movie__year">2011</p>
+      </div>
+
+      <div class="movie__card">
+        <img src="https://m.media-amazon.com/images/M/MV5BMzgzYjM4NTUtOTlhMS00MTJmLTkxZjgtYWY4NjI1ZWRiNGU4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg"class="movie__poster">
+        <h3 class="movie__title">Marvel Studios: Legends</h3>
+        <p class="movie__year">2021-</p>
+      </div>
+
+      <div class="movie__card">
+        <img src="https://m.media-amazon.com/images/M/MV5BNzU0ODgxNDUtMjhlYy00M2E3LTk3OGQtNjRhMzU5MTY4NWE2XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg"class="movie__poster">
+        <h3 class="movie__title">Marvel Studios: Assembled</h3>
+        <p class="movie__year">2021-2024</p>
+      </div>
+    </div>
+   </div>
+</main>
+</body>
+<!-- FOOTER -->
+<footer class="footer">
+ <div class="footer__body">
+   <div class="footer__text">
+     <p class="footer__para">&copy 2026 Simple Movies. Maverick Di Rossa</p>
+   </div>
+ </div>
+</footer>
+</html>
