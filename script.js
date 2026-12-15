@@ -1,4 +1,4 @@
-const API_KEY = e57e855b  
+const API_KEY = "e57e855b";
 const searchForm = document.querySelector('#searchForm')
 const searchInput = document.querySelector('#searchInput')
 const moviesGrid = document.querySelector('#moviesGrid')
@@ -21,7 +21,7 @@ async function fetchMovies(searchTerm){
     currentMovies = data.Search
     resultsInfo = textContent =  `Showing: ${searchTerm}`
     sortSelect.value = 'default'
-    displayMovies = (currentMovies)
+    displayMovies(currentMovies)
   } else {
     resultsInfo.textContent = `Showing: ${searchTerm}`
     moviesGrid.innerHTML = '<p>No Movies Found :(</p>'
