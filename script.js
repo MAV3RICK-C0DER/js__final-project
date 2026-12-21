@@ -4,6 +4,7 @@ const searchInput = document.querySelector('#searchInput')
 const moviesGrid = document.querySelector('#moviesGrid')
 const sortSelect = document.querySelector('#sortSelect')
 
+// DISPLAY MOVIES
 let currentMovies = []
 
 searchForm.addEventListener('submit', (e) => {
@@ -20,22 +21,21 @@ async function fetchMovies(searchTerm){
 
   if (data.Response === 'True') {
     currentMovies = data.Search
-    resultsInfo = textContent =  `Showing: ${searchTerm}`
     sortSelect.value = 'default'
     displayMovies(currentMovies)
   } else {
-    resultsInfo.textContent = `Showing: ${searchTerm}`
     moviesGrid.innerHTML = '<p>No Movies Found :(</p>'
     currentMovies = []
   }
 }
 
+
+// SORT MOVIES
 function displayMovies(movies){
   const movieResults = movies.map((movie) => {
-
     return `
       <div class="movie__card">
-        <img src="${movie.Poster}" class="movie__poster">
+        <img src="${movie.Poster === N/A ? "./assets/placeholder.png" : movie.Poster}" class="movie__poster">
         <h3 class="movie__title">${movie.Title}</h3>
         <p class="movie__year">${movie.Year}</p>
       </div>
@@ -53,8 +53,11 @@ function sortMovies (sortType) {
   let sortedMovies = [...currentMovies] 
 
   if (sortType === 'oldest__to__newest'){
-    sortedMovies.sort((a, b) => Number(a.Year) - Number(b.Year))
+    sortedMovies.sort((a,b) => parseInt(a.Year) - parseInt(b.Year))
   }
 
   displayMovies(sortedMovies)
 }
+
+fetchMovies("Marvel")
+

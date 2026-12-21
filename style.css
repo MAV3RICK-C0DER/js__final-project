@@ -134,6 +134,7 @@ text{
   object-fit: cover;
   margin: 0 auto;
   transition: all 300ms ease;
+  object-fit: cover;
 }
 
 
