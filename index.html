@@ -38,8 +38,9 @@
 <main>
   <!-- FILTER -->
   <div class="movie__filter">
-    <select class="movie__select">
+    <select class="movie__select" id="sortSelect">
       <option value="" disabled selected>Filter</option>
+      <option value="default">Default</option>
       <option value="oldest__to__newest">Oldest to Newest</option>
       <option value="newest__to__oldest">Newest to Oldest</option>
       <option value="a__z">A-Z</option>
@@ -108,8 +109,10 @@
         <h3 class="movie__title">Marvel Studios: Assembled</h3>
         <p class="movie__year">2021-2024</p>
       </div>
+      <div class="movie__card--place-holder">
+        <p class="movie__card--text">Poster Not Available</p>
+      </div>
     </div>
-   </div>
 </main>
 </body>
 <!-- FOOTER -->
