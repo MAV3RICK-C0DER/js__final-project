@@ -33,9 +33,10 @@ async function fetchMovies(searchTerm){
 // SORT MOVIES
 function displayMovies(movies){
   const movieResults = movies.map((movie) => {
+  
     return `
       <div class="movie__card">
-        <img src="${movie.Poster === N/A ? "./assets/placeholder.png" : movie.Poster}" class="movie__poster">
+      <img src="${movie.Poster === "N/A" ? "./assets/placeholder.jpg" : movie.Poster} "class="movie__poster">
         <h3 class="movie__title">${movie.Title}</h3>
         <p class="movie__year">${movie.Year}</p>
       </div>
@@ -54,6 +55,12 @@ function sortMovies (sortType) {
 
   if (sortType === 'oldest__to__newest'){
     sortedMovies.sort((a,b) => parseInt(a.Year) - parseInt(b.Year))
+  } else if (sortType === 'newest__to__oldest'){
+    sortedMovies.sort((a,b) => parseInt(b.Year) - parseInt(a.Year))
+  } else if (sortType === 'a__z'){
+    sortedMovies.sort((a,b) => a.Title.localeCompare(b.Title))
+  } else if (sortType ==='z__a'){
+    sortedMovies.sort((a,b) => b.Title.localeCompare(a.Title))
   }
 
   displayMovies(sortedMovies)
