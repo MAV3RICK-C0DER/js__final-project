@@ -103,7 +103,6 @@ text{
   max-width: 1420px;
 }
 
-
 .movie__card{
   width: 20%;
   max-width: 500px;
@@ -112,7 +111,8 @@ text{
 .movie__poster{
   width: 100%;
   margin: 0 auto;
-  height: 80%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
   padding-right: 16px;
 }
 
@@ -155,4 +155,30 @@ text{
 }
 
 
+/* SMALL PHONES */
+@media (max-width: 550px){
+  .header{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+  }
+  .header__main{
+    display: flex;  
+    align-items: center;
+    margin: 0 auto;
+    padding-bottom: 16px;
+  }
+  .mav__logo{
+    display: none;
+  }
+  .movie__card{
+    width: 33.33%;
+  }
+  .movie__title{
+    font-size: 16px;
+  }
+  .movie__year{
+    padding-bottom: 16px;
+  }
+  }
 

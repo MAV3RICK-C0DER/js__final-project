@@ -33,14 +33,14 @@ async function fetchMovies(searchTerm){
 // SORT MOVIES
 function displayMovies(movies){
   const movieResults = movies.map((movie) => {
-  
     return `
       <div class="movie__card">
-      <img src="${movie.Poster === "N/A" ? "./assets/placeholder.jpg" : movie.Poster} "class="movie__poster">
+        <img src="${movie.Poster}" class="movie__poster" onerror="this.onerror=null; this.src='./assets/placeholder.jpg';" alt="${movie.Title}">
         <h3 class="movie__title">${movie.Title}</h3>
         <p class="movie__year">${movie.Year}</p>
       </div>
     `
+
   }).join('')
 
   moviesGrid.innerHTML = movieResults
