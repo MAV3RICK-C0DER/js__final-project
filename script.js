@@ -18,14 +18,16 @@ searchForm.addEventListener('submit', (e) => {
 async function fetchMovies(searchTerm){
   const res = await fetch(`https://omdbapi.com/?apikey=${API_KEY}&s=${searchTerm}`)
   const data = await res.json()
-
-  if (data.Response === 'True') {
-    currentMovies = data.Search
-    sortSelect.value = 'default'
-    displayMovies(currentMovies)
-  } else {
-    moviesGrid.innerHTML = '<p>No Movies Found :(</p>'
-    currentMovies = []
+  try{
+    if (data.Response === 'True') {
+      currentMovies = data.Search
+      sortSelect.value = 'default'
+      displayMovies(currentMovies)
+  }
+  } 
+  catch{
+      moviesGrid.innerHTML = '<p>No Movies Found :(</p>'
+      currentMovies = []
   }
 }
 
