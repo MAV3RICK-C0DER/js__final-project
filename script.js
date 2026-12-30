@@ -16,9 +16,9 @@ searchForm.addEventListener('submit', (e) => {
 })
 
 async function fetchMovies(searchTerm){
-  const res = await fetch(`https://omdbapi.com/?apikey=${API_KEY}&s=${searchTerm}`)
-  const data = await res.json()
   try{
+    const res = await fetch(`https://omdbapi.com/?apikey=${API_KEY}&s=${searchTerm}`)
+    const data = await res.json()
     if (data.Response === 'True') {
       currentMovies = data.Search
       sortSelect.value = 'default'
@@ -26,7 +26,7 @@ async function fetchMovies(searchTerm){
   }
   } 
   catch{
-      moviesGrid.innerHTML = '<p>No Movies Found :(</p>'
+      moviesGrid.innerHTML = '<p>API fetch website is down</p>'
       currentMovies = []
   }
 }
